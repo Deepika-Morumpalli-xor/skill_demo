@@ -10,6 +10,6 @@ public:
 };
 
 int main(){
-    Number num = 10;
+    Number num(10);
     return 0;
 }
